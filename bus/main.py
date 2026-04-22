@@ -49,6 +49,7 @@ class StatusResponse(BaseModel):
     ready: bool
     models: list[str]
     plugins: list[str]
+    cloud_ready: bool
 
 
 @app.on_event("startup")
@@ -65,6 +66,7 @@ def status():
         ready=get_embedder() is not None,
         models=list_active_models(),
         plugins=list(_plugins.keys()),
+        cloud_ready=os.getenv("OPENAI_API_KEY") is not None,
     )
 
 
