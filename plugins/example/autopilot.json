@@ -1,0 +1,27 @@
+{
+  "id": "autopilot",
+  "name": "Autopilot File Organizer",
+  "description": "Ambient file-organizing agent for Downloads",
+  "categories": [
+    "Images",
+    "Documents",
+    "Receipts",
+    "Audio",
+    "Video",
+    "Archives",
+    "Code",
+    "Installers",
+    "Miscellaneous"
+  ],
+  "category_descriptions": {
+    "Images": "photos pictures screenshots jpg png gif images graphics",
+    "Documents": "documents text pdf word doc txt essays articles reports",
+    "Receipts": "receipts invoices bills purchases orders payments transactions",
+    "Audio": "audio music mp3 wav sound podcasts recordings",
+    "Video": "video movies mp4 mov clips recordings films",
+    "Archives": "archives zip tar compressed backups packages",
+    "Code": "code programming scripts source files software development",
+    "Installers": "installers applications setup executables packages dmg",
+    "Miscellaneous": "miscellaneous other unknown files assorted items"
+  }
+}
